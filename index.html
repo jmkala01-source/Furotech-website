@@ -1,0 +1,349 @@
+export default function FurotechWebsite() {
+  return (
+    <div className="font-sans bg-gray-50 text-gray-800">
+      {/* Header */}
+      <header className="bg-blue-900 text-white shadow-lg sticky top-0 z-50">
+        <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+          <div>
+            <h1 className="text-3xl font-bold">Furotech Telecom Co.</h1>
+            <p className="text-sm text-blue-200">Connecting Your Future</p>
+          </div>
+
+          <nav className="space-x-6 hidden md:flex">
+            <a href="#home" className="hover:text-cyan-300">Home</a>
+            <a href="#about" className="hover:text-cyan-300">About</a>
+            <a href="#services" className="hover:text-cyan-300">Services</a>
+            <a href="#booking" className="hover:text-cyan-300">Bookings</a>
+            <a href="#billing" className="hover:text-cyan-300">ISP Billing</a>
+            <a href="#contact" className="hover:text-cyan-300">Contact</a>
+          </nav>
+        </div>
+      </header>
+
+      {/* Hero Section */}
+      <section id="home" className="bg-gradient-to-r from-blue-900 via-indigo-800 to-cyan-700 text-white py-24 px-6">
+        <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+          <div>
+            <h2 className="text-5xl font-extrabold mb-6 leading-tight">
+              Smart Telecom & Technology Solutions
+            </h2>
+            <p className="text-lg text-blue-100 mb-8">
+              Furotech Telecom Co. delivers reliable internet services,
+              networking solutions, software systems, cloud technologies,
+              cybersecurity, CCTV installation, and digital transformation
+              services for homes and businesses.
+            </p>
+
+            <div className="flex gap-4 flex-wrap">
+              <button className="bg-cyan-400 hover:bg-cyan-300 text-black font-semibold px-6 py-3 rounded-2xl shadow-lg">
+                Get Started
+              </button>
+              <button className="border border-white hover:bg-white hover:text-blue-900 px-6 py-3 rounded-2xl">
+                Explore Services
+              </button>
+            </div>
+          </div>
+
+          <div className="bg-white/10 backdrop-blur-md rounded-3xl p-8 shadow-2xl">
+            <h3 className="text-2xl font-bold mb-6">Why Choose Us?</h3>
+            <ul className="space-y-4 text-blue-100">
+              <li>✔ Ultra-fast Fiber Internet</li>
+              <li>✔ ISP Billing Automation</li>
+              <li>✔ CCTV & Smart Security Systems</li>
+              <li>✔ Website & Mobile App Development</li>
+              <li>✔ 24/7 Customer Support</li>
+              <li>✔ Enterprise Networking Solutions</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      {/* About */}
+      <section id="about" className="py-20 px-6 bg-white">
+        <div className="max-w-6xl mx-auto text-center">
+          <h2 className="text-4xl font-bold text-blue-900 mb-6">About Us</h2>
+          <p className="text-lg leading-8 text-gray-700">
+            Furotech Telecom Co. is a modern technology company dedicated to
+            providing advanced telecommunications and ICT solutions to homes,
+            organizations, schools, businesses, and institutions. We specialize
+            in internet connectivity, structured cabling, wireless networking,
+            cloud systems, cybersecurity, software development, smart security,
+            and digital innovation.
+          </p>
+
+          <div className="grid md:grid-cols-3 gap-8 mt-12">
+            <div className="bg-gray-100 p-8 rounded-3xl shadow-md">
+              <h3 className="text-2xl font-semibold text-blue-800 mb-3">Mission</h3>
+              <p>
+                To deliver reliable, affordable, and innovative technology
+                solutions that empower businesses and communities.
+              </p>
+            </div>
+
+            <div className="bg-gray-100 p-8 rounded-3xl shadow-md">
+              <h3 className="text-2xl font-semibold text-blue-800 mb-3">Vision</h3>
+              <p>
+                To become a leading telecom and ICT solutions provider in Africa.
+              </p>
+            </div>
+
+            <div className="bg-gray-100 p-8 rounded-3xl shadow-md">
+              <h3 className="text-2xl font-semibold text-blue-800 mb-3">Core Values</h3>
+              <p>
+                Innovation, Reliability, Integrity, Customer Satisfaction, and
+                Excellence.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Services */}
+      <section id="services" className="py-20 px-6 bg-gray-100">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-4xl font-bold text-center text-blue-900 mb-14">
+            Our Services
+          </h2>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            {[
+              {
+                title: 'Fiber Internet Installation',
+                desc: 'Fast and stable internet connectivity solutions for homes and businesses.',
+              },
+              {
+                title: 'Networking Solutions',
+                desc: 'LAN/WAN setup, structured cabling, routers, switches, and Wi-Fi systems.',
+              },
+              {
+                title: 'CCTV & Security Systems',
+                desc: 'Professional smart surveillance and access control systems.',
+              },
+              {
+                title: 'Cloud Computing',
+                desc: 'Cloud storage, hosting, backup systems, and virtual infrastructure.',
+              },
+              {
+                title: 'Software Development',
+                desc: 'Custom websites, mobile apps, ERP systems, and business software.',
+              },
+              {
+                title: 'Cybersecurity',
+                desc: 'Network security, antivirus solutions, penetration testing, and data protection.',
+              },
+              {
+                title: 'IT Consultancy',
+                desc: 'Technology advisory services for organizations and institutions.',
+              },
+              {
+                title: 'Data Center Solutions',
+                desc: 'Server setup, rack installation, virtualization, and monitoring.',
+              },
+              {
+                title: 'Smart Home Automation',
+                desc: 'Automated lighting, smart access, and IoT integration services.',
+              },
+            ].map((service, index) => (
+              <div
+                key={index}
+                className="bg-white p-8 rounded-3xl shadow-lg hover:shadow-2xl transition duration-300"
+              >
+                <h3 className="text-2xl font-bold text-blue-800 mb-4">
+                  {service.title}
+                </h3>
+                <p className="text-gray-600 leading-7">{service.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Booking Section */}
+      <section id="booking" className="py-20 px-6 bg-white">
+        <div className="max-w-4xl mx-auto bg-gray-100 p-10 rounded-3xl shadow-lg">
+          <h2 className="text-4xl font-bold text-center text-blue-900 mb-10">
+            Service Booking System
+          </h2>
+
+          <form className="grid md:grid-cols-2 gap-6">
+            <input
+              type="text"
+              placeholder="Full Name"
+              className="p-4 rounded-xl border"
+            />
+            <input
+              type="email"
+              placeholder="Email Address"
+              className="p-4 rounded-xl border"
+            />
+            <input
+              type="tel"
+              placeholder="Phone Number"
+              className="p-4 rounded-xl border"
+            />
+
+            <select className="p-4 rounded-xl border">
+              <option>Select Service</option>
+              <option>Fiber Internet Installation</option>
+              <option>CCTV Installation</option>
+              <option>Networking Setup</option>
+              <option>Software Development</option>
+              <option>Cloud Solutions</option>
+            </select>
+
+            <input type="date" className="p-4 rounded-xl border" />
+            <input type="time" className="p-4 rounded-xl border" />
+
+            <textarea
+              placeholder="Additional Information"
+              rows="5"
+              className="md:col-span-2 p-4 rounded-xl border"
+            ></textarea>
+
+            <button className="md:col-span-2 bg-blue-900 hover:bg-blue-800 text-white py-4 rounded-2xl text-lg font-semibold">
+              Book Service
+            </button>
+          </form>
+        </div>
+      </section>
+
+      {/* ISP Billing */}
+      <section id="billing" className="py-20 px-6 bg-gradient-to-r from-indigo-900 to-blue-900 text-white">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-4xl font-bold text-center mb-12">
+            ISP Billing System
+          </h2>
+
+          <div className="grid md:grid-cols-2 gap-10">
+            <div className="bg-white/10 backdrop-blur-md p-8 rounded-3xl shadow-lg">
+              <h3 className="text-2xl font-bold mb-6">Customer Login</h3>
+
+              <form className="space-y-5">
+                <input
+                  type="text"
+                  placeholder="Customer ID"
+                  className="w-full p-4 rounded-xl text-black"
+                />
+                <input
+                  type="password"
+                  placeholder="Password"
+                  className="w-full p-4 rounded-xl text-black"
+                />
+
+                <button className="w-full bg-cyan-400 text-black font-semibold py-4 rounded-xl hover:bg-cyan-300">
+                  Login
+                </button>
+              </form>
+            </div>
+
+            <div className="bg-white/10 backdrop-blur-md p-8 rounded-3xl shadow-lg">
+              <h3 className="text-2xl font-bold mb-6">Billing Features</h3>
+
+              <ul className="space-y-4 text-blue-100">
+                <li>✔ Online Invoice Generation</li>
+                <li>✔ Subscription Management</li>
+                <li>✔ Mpesa Payment Integration</li>
+                <li>✔ Usage Monitoring Dashboard</li>
+                <li>✔ Automated SMS Notifications</li>
+                <li>✔ Customer Account Management</li>
+                <li>✔ Bandwidth Monitoring</li>
+                <li>✔ Monthly Reports & Analytics</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Contact */}
+      <section id="contact" className="py-20 px-6 bg-white">
+        <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12">
+          <div>
+            <h2 className="text-4xl font-bold text-blue-900 mb-6">
+              Contact Us
+            </h2>
+
+            <p className="text-lg text-gray-700 mb-6 leading-8">
+              Reach out to Furotech Telecom Co. for reliable telecom and ICT
+              solutions.
+            </p>
+
+            <div className="space-y-4 text-lg">
+              <p><strong>Phone:</strong> 0790084045 / 0789696258</p>
+              <p><strong>Email:</strong> info@furotech.ac.ke</p>
+              <p><strong>Website:</strong> www.furotech.ac.ke</p>
+              <p><strong>Location:</strong> Nairobi, Kenya</p>
+            </div>
+          </div>
+
+          <div className="bg-gray-100 p-8 rounded-3xl shadow-lg">
+            <h3 className="text-2xl font-bold text-blue-900 mb-6">
+              Send a Message
+            </h3>
+
+            <form className="space-y-5">
+              <input
+                type="text"
+                placeholder="Your Name"
+                className="w-full p-4 rounded-xl border"
+              />
+
+              <input
+                type="email"
+                placeholder="Your Email"
+                className="w-full p-4 rounded-xl border"
+              />
+
+              <textarea
+                rows="6"
+                placeholder="Your Message"
+                className="w-full p-4 rounded-xl border"
+              ></textarea>
+
+              <button className="bg-blue-900 text-white px-8 py-4 rounded-2xl hover:bg-blue-800">
+                Submit Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-blue-950 text-blue-100 py-10 px-6">
+        <div className="max-w-7xl mx-auto grid md:grid-cols-3 gap-10">
+          <div>
+            <h3 className="text-2xl font-bold mb-4">Furotech Telecom Co.</h3>
+            <p>
+              Innovative telecom and ICT solutions for modern businesses and
+              homes.
+            </p>
+          </div>
+
+          <div>
+            <h4 className="text-xl font-semibold mb-4">Quick Links</h4>
+            <ul className="space-y-2">
+              <li>Home</li>
+              <li>About</li>
+              <li>Services</li>
+              <li>Bookings</li>
+              <li>ISP Billing</li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="text-xl font-semibold mb-4">Contact</h4>
+            <ul className="space-y-2">
+              <li>0790084045</li>
+              <li>0789696258</li>
+              <li>info@furotech.ac.ke</li>
+              <li>www.furotech.ac.ke</li>
+            </ul>
+          </div>
+        </div>
+
+        <div className="border-t border-blue-800 mt-10 pt-6 text-center text-sm">
+          © 2026 Furotech Telecom Co. All Rights Reserved.
+        </div>
+      </footer>
+    </div>
+  );
+}
